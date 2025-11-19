@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ly1uOo+Aw3I=",
+  "success": true,
+  "projectFilePath": "D:\\DotNetC#\\ProductInventoryManagement\\ProductInventoryManagement.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\udard\\.nuget\\packages\\consoletables\\2.6.1\\consoletables.2.6.1.nupkg.sha512"
+  ],
+  "logs": []
+}
